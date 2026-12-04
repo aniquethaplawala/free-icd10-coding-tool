@@ -30,7 +30,7 @@ export default function Privacy() {
         </ul>
 
         <h2>Cookies and tracking</h2>
-        <p>This tool sets no cookies and runs no analytics, ads or session recording.</p>
+        <p>This tool sets one cookie, which counts how many free notes your browser has used today so the daily limit works. It holds only the date and a count, never note text. We use Vercel Web Analytics to count page views. It sets no cookies, does not identify you and never sees what you paste. There are no ads and no session recording.</p>
 
         <h2>Who handles your note</h2>
         <ul>

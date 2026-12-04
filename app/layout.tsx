@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { PoweredBySully } from "@/components/PoweredBySully";
 import { INDEXABLE, SITE_URL, TOOL } from "@/lib/config";
 import "./globals.css";
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         {children}
         <PoweredBySully />
+        <Analytics />
       </body>
     </html>
   );
