@@ -20,6 +20,10 @@ export const metadata: Metadata = {
   robots: INDEXABLE ? { index: true, follow: true } : { index: false, follow: false },
   openGraph: { title, description, type: "website", url: "/", siteName: TOOL.name },
   twitter: { card: "summary_large_image", title, description },
+  // Search Console ownership tag; set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION to the tag's content value.
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } }
+    : {}),
 };
 
 export const viewport: Viewport = { themeColor: "#faf8f5", width: "device-width", initialScale: 1 };
